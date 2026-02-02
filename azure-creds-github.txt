@@ -1,0 +1,5 @@
+Tenant ID: a6f8d2b1-384d-43a1-8ce0-3d6633ec802b
+Tenant Domain: contoso.onmicrosoft.com
+
+Client ID: b976a051-5748-414e-bb07-6056fb63ee77
+Client Secret: 2pJ8Q~IEY0DmAi1HDSx5jgA8nF44_i6vgzHqFdmU
